@@ -51,9 +51,9 @@ Breaking down these three derivatives:
    2. How much the weighted sum affects the output: $\frac{\partial a_j^l}{\partial z_j^l} = \sigma'(z_j^l)$ (The derivative of the activation function).
    3. How much the weight affects the weighted sum: $\frac{\partial z_j^l}{\partial w_{jk}^l} = a_k^{l-1}$
 
-Combining these terms gives the error gradient for that specific weight:
-$$\frac{\partial C}{\partial w_{jk}^l} = \delta_j^l \cdot a_k^{l-1}$$ 
-(Where $\delta_j^l = \frac{\partial C}{\partial z_j^l}$ represents the total error vector of layer $l$).
+#### Combining these terms gives the error gradient for that specific weight:
+#### $$\frac{\partial C}{\partial w_{jk}^l} = \delta_j^l \cdot a_k^{l-1}$$ 
+#### (Where $\delta_j^l = \frac{\partial C}{\partial z_j^l}$ represents the total error vector of layer $l$).
 ------------------------------
 ## 5. Optimization: Gradient Descent
 Once calculus provides the gradients (the direction of steepest error increase), the system takes a step in the opposite direction to reduce the error. [2] 
